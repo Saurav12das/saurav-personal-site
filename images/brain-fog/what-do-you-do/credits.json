@@ -1,12 +1,14 @@
 {
-  "created": "2026-10-24",
-  "method": "Hand-coded SVG illustration, rendered at 1536x1024 with headless Chrome and saved as JPEG with sips",
+  "created": "2026-12-19",
+  "method": "Built-in image_gen tool",
+  "styleReference": "Brain Fog automation collage and Social Coin editorial collage; warm ivory paper, antique black-ink copperplate engravings, torn paper foreground edge, and one large burnt-orange circular disc.",
   "images": [
     {
-      "file": "name-badge.jpg",
-      "thumbnail": "name-badge-thumb.jpg",
-      "source": "name-badge.svg",
-      "description": "Original vector illustration for Brain Fog issue 003: a lanyard name badge with the name written in and the job-title line left blank, on warm ivory paper with a hatched halo. Not AI-generated and not a photograph. Contains no text."
+      "file": "what-do-you-do.jpg",
+      "thumbnail": "what-do-you-do-thumb.jpg",
+      "original": "what-do-you-do-original.jpg",
+      "description": "AI-generated conceptual editorial illustration for Brain Fog issue 003: an engraved acoustic listening horn and a vintage hand holding a blank hanging paper tag in front of a matte burnt-orange disc, above a scientist at a microscope and friends conversing around a table. Not a historical photograph or documentary evidence.",
+      "prompt": "Landscape 3:2 editorial cover illustration matching Brain Fog's nineteenth-century antique black-ink copperplate engraving and analog cut-paper collage style on warm grainy ivory paper (#f5f3eb) with one large flat matte burnt-orange circular disc, dotted orbital arcs, small four-point stars, and a subtly torn ivory paper bottom foreground. Central motif: a vintage engraved human hand reaching from the right to hold a blank hanging paper identification tag suspended on a cord beside an antique engraved acoustic listening horn, with the burnt-orange disc behind them. Lower vignette: a seated scientist with a microscope and open notebooks on the left, friends talking around an outdoor table and two figures walking on a path to the right. No text, letters, numbers, logos, or watermarks."
     }
   ]
 }

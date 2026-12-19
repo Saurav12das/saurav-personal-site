@@ -16,5 +16,11 @@
     "source": "https://penguinrandomhousehighereducation.com/book/?isbn=9780525561774",
     "image": "https://images.penguinrandomhouse.com/cover/9780525561774",
     "usage": "Book cover identifying a reading discovery. Copyright remains with the respective rights holders."
+  },
+  "if-anyone-builds-it-everyone-dies.jpg": {
+    "title": "If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All by Eliezer Yudkowsky and Nate Soares, US hardcover, ISBN 9780316595643",
+    "source": "https://ifanyonebuildsit.com/",
+    "image": "https://covers.openlibrary.org/b/isbn/9780316595643-L.jpg",
+    "usage": "Book cover identifying a current read. Copyright remains with the respective rights holders."
   }
 }

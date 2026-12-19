@@ -6,7 +6,23 @@
     <description>New posts from Groundwork, Brain Fog, Building, Screen Time, and Bookshelf.</description>
     <language>en-us</language>
     <atom:link href="https://sauravdas.me/feeds/all.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 24 Oct 2026 12:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:26:00 -0500</lastBuildDate>
+    <item>
+      <title>Screen Time: I Play Rocky (4.5/5)</title>
+      <link>https://sauravdas.me/writings/watching#i-play-rocky</link>
+      <guid isPermaLink="false">https://sauravdas.me/updates/2026-12-19-i-play-rocky</guid>
+      <pubDate>Sat, 19 Dec 2026 12:26:00 -0500</pubDate>
+      <category>Screen Time</category>
+      <description>Added I Play Rocky (2026, 4.5/5) to Screen Time — Sylvester Stallone becoming Sylvester Stallone against all odds, staying authentic to his dream without pivoting for money.</description>
+    </item>
+    <item>
+      <title>On the Bookshelf: reading If Anyone Builds It, Everyone Dies</title>
+      <link>https://sauravdas.me/writings/books#if-anyone-builds-it</link>
+      <guid isPermaLink="false">https://sauravdas.me/updates/2026-12-19-if-anyone-builds-it</guid>
+      <pubDate>Sat, 19 Dec 2026 12:25:00 -0500</pubDate>
+      <category>Bookshelf</category>
+      <description>Pivoted to Eliezer Yudkowsky and Nate Soares’s If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All — sitting directly with the existential-risk argument on superhuman AI and alignment.</description>
+    </item>
     <item>
       <title>003 — What do you do?</title>
       <link>https://sauravdas.me/brain-fog/what-do-you-do</link>

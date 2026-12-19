@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hop Explorer — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Hop Explorer. All data stays on your device — no accounts, no tracking, no servers." />
+  <meta name="description" content="Privacy policy for Hop Explorer. Your journal stays on your device, and in your own private iCloud if you turn on sync. No accounts, ads, analytics, or tracking." />
   <link rel="canonical" href="https://sauravdas.me/hop-explorer/privacy" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Hop Explorer — Privacy Policy" />
-  <meta property="og:description" content="All data stays on your device — no accounts, no tracking, no servers." />
+  <meta property="og:description" content="Your journal stays on your device, and in your own private iCloud if you turn on sync. No accounts, ads, analytics, or tracking." />
   <meta property="og:url" content="https://sauravdas.me/hop-explorer/privacy" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
@@ -89,26 +89,48 @@
     <section class="hero">
       <div class="eyebrow">Privacy Policy</div>
       <h1>Hop Explorer</h1>
-      <p class="updated">Effective October 21, 2026</p>
-      <p class="tldr">Hop Explorer does not collect your journal. Your beers, photos, ratings, and notes are stored on your device. Device backups and links you choose to open are described below.</p>
+      <p class="updated">Updated for version 2.0 · Effective November 12, 2026</p>
+      <p class="tldr">Hop Explorer does not collect your data. Your journal, lists, cellar, and photos are stored on your device, and also in your own private iCloud if you turn on iCloud sync. The developer can't see any of it.</p>
     </section>
 
     <main>
       <h2>Data collection</h2>
-      <p>Hop Explorer has no user accounts, advertising, analytics, tracking, or developer-operated backend. Your journal is not uploaded to us. Photo cutouts and flavor suggestions are processed on your device.</p>
+      <p>Hop Explorer has no user accounts, advertising, analytics, tracking, or developer-operated servers. Nothing you enter in the app is sent to the developer. This matches the “Data Not Collected” privacy label on the App Store.</p>
+      <p>Reading labels and menus, cutting out photos, and suggesting beers all happen on your device.</p>
 
       <h2>Data storage</h2>
-      <p>All information you enter in the app — beer entries, tasting notes, ratings, flavor profiles, photos, and optional place names — is stored locally in the app's private storage on your iPhone or iPad. Depending on your settings, this data may be included in your device backups (iCloud Backup or computer backups), which are governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+      <p>Everything you enter in the app — beer entries, tasting notes, ratings, flavor profiles, photos, places, your Want to Try list, and the bottles in your cellar — is stored in the app's private storage on your iPhone or iPad. Depending on your settings, this data may also be included in your device backups (iCloud Backup or computer backups), which are governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
-      <h2>Photos</h2>
-      <p>If you attach a photo to a beer entry, the app copies your selected photo into its private on-device storage. Hop Explorer uses Apple's photo picker, which means the app can only ever access the specific photos you explicitly choose — it cannot browse or scan your photo library.</p>
+      <h2>iCloud sync (optional)</h2>
+      <p>iCloud sync is off until you turn it on. When it's on, your journal entries, lists, cellar bottles, and photos are stored in a private database in your own iCloud account, using Apple's CloudKit, so they stay the same on your iPhone and iPad.</p>
+      <ul>
+        <li>Only you can see this data. The developer has no access to it.</li>
+        <li>Apple stores it under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, and it counts toward your iCloud storage.</li>
+        <li>If you turn sync off or sign out of iCloud, everything stays on your device and syncing stops. Data already in iCloud stays there until you delete it, as described under Data deletion below.</li>
+      </ul>
 
-      <h2>Places and external links</h2>
-      <p>Hop Explorer does not request or read your device's location. You can type a city, taproom, or other place name into an entry. That name is saved with your journal. If you tap a place in Beer Map, Hop Explorer opens Apple Maps with that place name as a search query. Apple Maps handles that search under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; your beer entries, photos, ratings, and notes are not included.</p>
-      <p>Privacy and support links open this website in your browser. Your browser and the destination service handle those visits separately from the app.</p>
+      <h2>Camera, photos, and scanning</h2>
+      <p>Hop Explorer uses the camera only when you choose to take a photo of a beer, a label, a bottle, or a menu. To use a photo you already have, it opens Apple's photo picker, so the app only receives the photos you choose and cannot browse your library.</p>
+      <p>When you scan a label or a menu, the text is read on your device with Apple's Vision framework. A menu photo is used only to find the beers on it and is not saved. Photos you attach to a beer or a bottle are copied into the app's private storage, and into your private iCloud if sync is on.</p>
+      <p>If you save a beer card to Photos, iOS asks for permission to add images. Hop Explorer only adds the card; it does not read your library.</p>
+
+      <h2>Places and Apple Maps</h2>
+      <p>Hop Explorer does not request or read your device's location.</p>
+      <p>When you type in a place field, what you type is sent to Apple Maps to suggest matching taprooms, breweries, and cities. Place names saved in your journal are also looked up with Apple Maps so they can appear on Beer Map. Only the place name is sent — never your entries, photos, ratings, or notes. If you tap Open in Apple Maps, the Maps app opens that place. Apple handles these requests under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+      <h2>Apple Watch, widgets, and Siri</h2>
+      <p>When you log a beer on Apple Watch, the Watch app sends its name, style, rating, whether you'd buy it again, and the date to your paired iPhone, which adds it to your journal. Your iPhone sends a short list of your recent beers back to the Watch. This goes directly between your own devices through Apple's Watch connection, not through any developer server.</p>
+      <p>Widgets show a summary of your journal that the app saves on your device. Siri and Shortcuts actions open the app on your device; Apple handles what you say to Siri.</p>
+
+      <h2>Backups and exports</h2>
+      <p>Export Backup saves a folder with your journal, lists, cellar, and photos to the place you pick in Files — on your device, in iCloud Drive, or somewhere else. Export as Spreadsheet creates a CSV file of your journal, and you can share a beer card or your year in beer as an image. Each of these goes only where you choose to save or send it. Restore from Backup reads only the backup folder you pick.</p>
+
+      <h2>Links to this website</h2>
+      <p>Privacy and support links open this website in your browser. Your browser and this website's host handle those visits separately from the app.</p>
 
       <h2>Data deletion</h2>
-      <p>You can delete individual entries in the app after confirming the deletion. Deleting the app removes its local journal. Any copies already included in device backups are managed through your iCloud or computer backup settings; deleting an entry does not erase older backups.</p>
+      <p>You can delete any beer, list item, or bottle in the app. If iCloud sync is on, a deleted item is also removed from iCloud and your other devices. Deleting the app removes the data stored on that device.</p>
+      <p>If you have used iCloud sync, a copy stays in your iCloud after you turn sync off or delete the app. To remove it, open the Settings app, tap your name, then iCloud, and delete Hop Explorer's data from your iCloud storage. Backup folders you exported and older device backups are managed separately; deleting an entry does not erase them.</p>
 
       <h2>Children's privacy</h2>
       <p>Hop Explorer is an app about beer and is intended for users of legal drinking age. It is not directed at children and, as described above, collects no data from anyone.</p>

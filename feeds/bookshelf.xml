@@ -6,7 +6,15 @@
     <description>Reading notes, reviews, and books to explore.</description>
     <language>en-us</language>
     <atom:link href="https://sauravdas.me/feeds/bookshelf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 05 Oct 2026 21:28:37 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:25:00 -0500</lastBuildDate>
+    <item>
+      <title>On the Bookshelf: reading If Anyone Builds It, Everyone Dies</title>
+      <link>https://sauravdas.me/writings/books#if-anyone-builds-it</link>
+      <guid isPermaLink="false">https://sauravdas.me/updates/2026-12-19-if-anyone-builds-it</guid>
+      <pubDate>Sat, 19 Dec 2026 12:25:00 -0500</pubDate>
+      <category>Bookshelf</category>
+      <description>Pivoted to Eliezer Yudkowsky and Nate Soares’s If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All — sitting directly with the existential-risk argument on superhuman AI and alignment.</description>
+    </item>
     <item>
       <title>On the Bookshelf: How to Feed the World</title>
       <link>https://sauravdas.me/writings/books#how-to-feed-the-world</link>

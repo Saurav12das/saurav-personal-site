@@ -63,6 +63,18 @@
       "mark": "g"
     },
     {
+      "label": "ORCID",
+      "description": "Research record & 48 works",
+      "href": "https://orcid.org/0000-0003-2582-4594",
+      "mark": "iD"
+    },
+    {
+      "label": "Plot & Proof",
+      "description": "Substack on food, soil & climate",
+      "href": "https://sauravdas.substack.com/",
+      "mark": "¶"
+    },
+    {
       "label": "Follow updates",
       "description": "Choose a topic or follow everything",
       "href": "/follow.html",

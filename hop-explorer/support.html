@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hop Explorer — Support</title>
-  <meta name="description" content="Support for Hop Explorer, the personal beer journal for iPhone. FAQs and contact information." />
+  <meta name="description" content="Support for Hop Explorer, the personal beer journal for iPhone, iPad, and Apple Watch. FAQs on iCloud sync, backups, and more, plus contact information." />
   <link rel="canonical" href="https://sauravdas.me/hop-explorer/support" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Hop Explorer — Support" />
@@ -98,6 +98,8 @@
     }
     details[open] summary::after { content: "–"; }
     details p { margin-top: 10px; color: var(--muted); }
+    details a { color: var(--accent); text-decoration: none; }
+    details a:hover { color: var(--accent-deep); text-decoration: underline; }
     footer { border-top: 1px solid var(--line); padding: 24px 0 48px; }
     footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; }
     footer a {
@@ -124,7 +126,7 @@
           <h1>Hop Explorer</h1>
         </div>
       </div>
-      <p class="deck">A personal beer journal for iPhone and iPad. Keep tasting notes, revisit favorite places, and watch your palate take shape.</p>
+      <p class="deck">A personal beer journal for iPhone, iPad, and Apple Watch. Keep tasting notes, scan labels and menus, track your cellar, and watch your palate take shape.</p>
     </section>
 
     <main>
@@ -138,42 +140,60 @@
 
       <details>
         <summary>Where is my data stored?</summary>
-        <p>Your journal is saved in the app's private storage on your iPhone or iPad. Hop Explorer has no accounts, advertising, analytics, or developer-operated backend. Your journal may be included in your device backups. Opening a saved place in Apple Maps shares only that place name with Maps.</p>
+        <p>Your journal is saved in the app's private storage on your iPhone or iPad. If you turn on iCloud sync, it is also stored in your own private iCloud, where only you can see it. Hop Explorer has no accounts, advertising, analytics, or developer-operated servers. Your journal may also be included in your device backups. See the <a href="/hop-explorer/privacy">privacy policy</a> for details.</p>
       </details>
 
       <details>
-        <summary>How do I back up my beer library?</summary>
-        <p>Keep a current iCloud or computer backup of your device and check that Hop Explorer is included in it. Restoring a backup that contains the app's data restores the journal saved in that backup. The app does not provide its own cloud sync.</p>
+        <summary>How do I turn on iCloud sync?</summary>
+        <p>In the Journal tab, tap the gear icon to open Settings. In the iCloud section, turn on Sync with iCloud. Do the same on each iPhone or iPad you want to keep in step. You need to be signed in to iCloud on the device. Sync is off until you turn it on.</p>
+        <p>If you turn it off later, everything stays on your device and syncing stops. What's already in iCloud stays there until you delete it.</p>
+      </details>
+
+      <details>
+        <summary>What does Sync Now do?</summary>
+        <p>Sync usually happens on its own after you make changes. Sync Now does it right away: it checks iCloud for changes from your other devices, then sends any changes from this device that haven't gone up yet. The line above the button shows how it went, such as “Up to date” with the time, or a message if something needs fixing, like being signed out of iCloud or iCloud storage being full.</p>
+      </details>
+
+      <details>
+        <summary>How do I back up my beer journal?</summary>
+        <p>In the Journal tab, tap the gear icon, then Export Backup…, and choose where to save it in Files — on your device, in iCloud Drive, or somewhere else. The backup is a folder with your journal, lists, cellar, and photos.</p>
+        <p>To restore, tap Restore from Backup… and pick that folder. It adds anything missing and keeps whichever copy of an entry is newer.</p>
+        <p>Export as Spreadsheet (CSV) gives you a file of your journal to open in Numbers or Excel. It can't be restored into the app, so keep a backup folder too.</p>
       </details>
 
       <details>
         <summary>How do I delete a beer entry?</summary>
-        <p>Open the beer from your Cellar, scroll to Delete Beer, and confirm. This removes the entry and its photos from the app. Removing a beer from Library only removes it from your favorites; it stays in your Cellar.</p>
+        <p>Open the beer from your Journal, scroll to Delete Beer, and confirm. This removes the entry and its photos from the app, and from iCloud and your other devices if sync is on. Removing a beer from Library only removes it from your favorites; it stays in your Journal. To delete a bottle in your Cellar, swipe left on it and tap Delete.</p>
       </details>
 
       <details>
         <summary>How do I erase all my data?</summary>
-        <p>Deleting the app removes its local journal. Copies in earlier iCloud or computer backups are controlled by your backup settings and must be managed separately.</p>
+        <p>Deleting the app removes the data stored on that device. If you have used iCloud sync, also remove the copy in iCloud: open the Settings app, tap your name, then iCloud, and delete Hop Explorer's data from your iCloud storage. Exported backup folders and earlier iCloud or computer backups are managed separately.</p>
       </details>
 
       <details>
-        <summary>Why does the app ask for photo library access?</summary>
-        <p>Only so you can attach photos of a beer to its journal entry. Photos you choose are copied into the app's private storage; the app never scans or uploads your library.</p>
+        <summary>Why does the app ask for camera or photo access?</summary>
+        <p>The camera is used only when you choose to photograph a beer, label, bottle, or menu. To use a photo you already have, the app opens Apple's photo picker, which shares only the photos you choose. Label and menu text is read on your device. If you save a beer card to Photos, iOS asks for permission to add it; the app never reads or uploads your library.</p>
       </details>
 
       <details>
         <summary>How do places and Beer Map work?</summary>
-        <p>Type a city, taproom, or other place name when adding or editing an entry. Beer Map lists those places. Tap one to search for that place in Apple Maps. Hop Explorer does not request your device's location.</p>
+        <p>When you add or edit an entry, type a city, taproom, or other place. Apple Maps suggests matches as you type, and places you save show up on Beer Map. Only the place name is sent to Apple Maps. Tap a place to see the beers you had there, or open it in Apple Maps. Hop Explorer does not request your device's location.</p>
+      </details>
+
+      <details>
+        <summary>How does the Apple Watch app work?</summary>
+        <p>Open Hop Explorer on your Apple Watch and tap Log a Beer. Enter the beer's name, pick a style, set a rating with the Digital Crown, and tap Save. The beer is sent to your paired iPhone and added to your Journal. If your iPhone isn't nearby, it arrives the next time the two connect.</p>
       </details>
 
       <details>
         <summary>How do I edit a beer?</summary>
-        <p>Open the beer from your Cellar and tap Edit. You can change its name, brewery, photo, style, rating, tasting notes, place, and flavor profile, then tap Save.</p>
+        <p>Open the beer from your Journal and tap Edit. You can change its name, brewery, photo, style, rating, tasting notes, place, and flavor profile, then tap Save.</p>
       </details>
 
       <details>
-        <summary>What iOS version do I need?</summary>
-        <p>Hop Explorer requires iOS 17 or later.</p>
+        <summary>What do I need to run Hop Explorer?</summary>
+        <p>iOS 17 or iPadOS 17 or later. The Apple Watch app needs watchOS 10 or later. iCloud sync needs an iCloud account signed in on each device.</p>
       </details>
     </main>
   </div>
