@@ -36,6 +36,19 @@
 .about-media-note { margin: 24px 0 0; max-width: 640px; font-size: 14.5px; line-height: 1.6; color: var(--ds-muted); }
 .about-media-note a { color: var(--ds-accent); text-decoration: underline; text-underline-offset: 3px; }
 
+/* Recognition spotlight card */
+.about-highlight { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 40px; align-items: center; margin-bottom: 28px; padding: 24px 28px; border: 1px solid var(--ds-line); border-left: 3px solid var(--ds-accent); border-radius: 3px; background: var(--ds-paper); }
+.about-highlight h3 { margin: 0 0 8px; font: 600 clamp(22px, 2.5vw, 28px)/1.18 var(--ds-display); color: var(--ds-ink); }
+.about-highlight p:not(.ed-kicker) { max-width: 680px; margin: 0; font-size: 15px; line-height: 1.62; color: var(--ds-text); }
+
+/* Research funding, editorial service & mentorship */
+.about-service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.about-service-card { display: flex; flex-direction: column; padding: 24px 26px; border: 1px solid var(--ds-line); border-radius: 3px; background: var(--ds-paper); }
+.about-service-card h3 { margin: 0 0 10px; font: 600 24px/1.18 var(--ds-display); color: var(--ds-ink); }
+.about-service-card p:not(.ed-kicker) { margin: 0 0 14px; font-size: 14.5px; line-height: 1.62; color: var(--ds-text); }
+.about-service-card p:last-child { margin-bottom: 0; }
+.about-service-meta { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--ds-line); font-size: 13px; line-height: 1.5; color: var(--ds-muted); }
+
 /* Profiles & credentials */
 .about-profile-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; }
 .about-profile-tile { display: flex; flex-direction: column; padding: 20px 22px; border: 1px solid var(--ds-line); border-radius: 3px; background: #fff; text-decoration: none; transition: border-color .18s; }
@@ -47,8 +60,10 @@
 
 @media (max-width: 1000px) {
   .about-story-grid { grid-template-columns: 1fr; gap: 28px; }
+  .about-highlight { grid-template-columns: 1fr; padding: 22px; }
   .about-appearance { grid-template-columns: 1fr; gap: 8px; }
   .about-appearance-links { justify-content: flex-start; margin-top: 6px; }
+  .about-service-grid { grid-template-columns: 1fr; gap: 16px; }
   .about-profile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
