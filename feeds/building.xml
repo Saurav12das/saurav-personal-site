@@ -6,7 +6,15 @@
     <description>Products, apps, and experiments.</description>
     <language>en-us</language>
     <atom:link href="https://sauravdas.me/feeds/building.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 04 Oct 2026 18:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Building: FieldLog is on the App Store</title>
+      <link>https://sauravdas.me/products#fieldlog</link>
+      <guid isPermaLink="false">https://sauravdas.me/updates/2026-12-29-fieldlog-app-store</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 -0500</pubDate>
+      <category>Building</category>
+      <description>FieldLog is now on the App Store for iPhone and iPad, free to download, with a walkthrough series on its new YouTube channel.</description>
+    </item>
     <item>
       <title>Building: ideas taking shape</title>
       <link>https://sauravdas.me/products</link>
